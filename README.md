@@ -1,98 +1,98 @@
-<!-- Header with wave animation -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Aryan%20Raj&fontSize=60&fontAlignY=35&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%7C%20Reliable%20Backend%20Systems&descAlignY=55&animation=twinkling" width="100%" />
-
-
-<h2 align="left">About Me</h2>
-
-<p align="left">
-<img align="right" src="https://i.giphy.com/gXr3j6YAClXFfZABn5.webp" width="420" height="450" alt="coding gif">
-
-  - Building: <strong>Reliable backend systems with Java & Spring Boot in combination with good ui/ux using React js</strong><br/>
-  - Focused on: <strong>REST APIs, PostgreSQL, Security, Transactions & Concurrency</strong><br/>
-  - Learning: <strong>Kafka, Distributed Systems & System Design </strong><br/>
-  - Ask me about: <strong>Java, Spring Boot, REST APIs, PostgreSQL, Concurrency</strong><br/>
-  - <strong>Bank-Ledger live: <strong><a href="https://ledgerlypay.vercel.app" target="_blank">ledgerlypay</a></strong><br/>
-  - Fun fact: <strong>I like long coding sessions with music in the background</strong>
-</p>
-
-
-<h2 align="left">Tech Stack</h2>
-
-<p align="left">
-
-  <!-- Core Backend -->
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
-
-  <!-- APIs & Messaging -->
-  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
-
-  <!-- Databases -->
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-
-  <!-- DevOps & Cloud -->
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-
-  <!-- AI -->
-  <img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-
-</p>
-
-
-<h2 align="left">Profile Summary</h2>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AryanDevCodes&theme=transparent" width="100%"/>
-  <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AryanDevCodes&theme=transparent" height="150"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AryanDevCodes&theme=transparent" height="150"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AryanDevCodes&theme=transparent" height="150"/>
-</div>
-
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero/hero-static.png">
+  <img src="./assets/hero/hero.gif" width="100%" alt="System initialized. Player 01: Aryan Raj, Java Backend Developer. Building systems that stay correct under pressure.">
+</picture>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AryanDevCodes/AryanDevCodes/output/github-contribution-grid-snake.svg" />
+<img src="./assets/readme/role.svg" width="100%" alt="Java Backend Developer | Software Engineer"><br>
+<a href="https://aryandevcodes.me"><img src="./assets/footer/btn-portfolio.svg" width="120" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/aryandevcodes"><img src="./assets/footer/btn-linkedin.svg" width="120" alt="LinkedIn"></a>
+<a href="https://github.com/AryanDevCodes"><img src="./assets/footer/btn-github.svg" width="120" alt="GitHub"></a>
 </p>
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
+  <img src="./assets/sections/section-divider.gif" width="100%" alt="">
+</picture>
 
-<h2 align="left">Connect with me</h2>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/player-profile.svg">
+  <img src="./assets/sections/player-profile.gif" width="100%" alt="Character profile. Aryan Raj, software engineer specialising in Java backend development. B.Tech in AI and Machine Learning (2026), India. Interests: distributed systems, event-driven systems, databases, AI integration.">
+</picture>
 
-<p align="left">
-  <a href="https://linkedin.com/in/aryandevcodes" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
+  <img src="./assets/sections/section-divider.gif" width="100%" alt="">
+</picture>
 
-  <a href="mailto:rajaryan.codes@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/tech-arsenal.svg">
+  <img src="./assets/sections/tech-arsenal.gif" width="100%" alt="Tech arsenal. Languages: Java, Python, SQL. Backend: Spring Boot, Spring Security, Spring Data JPA, Hibernate. Data and messaging: PostgreSQL, Redis, Apache Kafka. Tools: Docker, Git, GitHub Actions, Linux, AWS fundamentals.">
+</picture>
 
-  <a href="https://aryandevcodes.me" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
+  <img src="./assets/sections/section-divider.gif" width="100%" alt="">
+</picture>
+
+<a href="https://github.com/AryanDevCodes/Bank-Ledger-Payment-Engine">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/double-ledger.svg">
+  <img src="./assets/projects/double-ledger.gif" width="100%" alt="Mission 01: Double Ledger">
+</picture>
+</a>
+
+<img src="./assets/readme/double-ledger.svg" width="100%" alt="Double Ledger: an immutable double-entry ledger and payment backend focused on transaction correctness, payment idempotency and secure financial operations. Java 21, Spring Boot, PostgreSQL, Spring Security, JWT, React, TypeScript.">
+<p align="center">
+<a href="https://github.com/AryanDevCodes/Bank-Ledger-Payment-Engine"><img src="./assets/readme/repository.svg" width="120" alt="Repository"></a>
+<a href="https://ledgerlypay.vercel.app/"><img src="./assets/readme/live-demo.svg" width="120" alt="Live demo"></a>
 </p>
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/syncora.svg">
+  <img src="./assets/projects/syncora.gif" width="100%" alt="Mission 02: Syncora">
+</picture>
 
-<!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=footer&text=Thanks%20for%20visiting!&fontSize=40&fontAlignY=65&desc=Java%20Backend%20Developer%20%7C%20Open%20to%20Software%20Engineering%20Opportunities&descAlignY=85&animation=twinkling" width="100%" />
+<img src="./assets/readme/syncora.svg" width="100%" alt="Syncora: a real-time collaboration platform exploring event-driven architecture. Spring Boot, Apache Kafka.">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/rag-chatbot.svg">
+  <img src="./assets/projects/rag-chatbot.gif" width="100%" alt="Mission 03: RAG Chatbot">
+</picture>
+
+<img src="./assets/readme/rag-chatbot.svg" width="100%" alt="RAG Chatbot: a document-based AI assistant using retrieval-augmented generation. Spring AI, PostgreSQL, pgvector.">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
+  <img src="./assets/sections/section-divider.gif" width="100%" alt="">
+</picture>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/engineering.svg">
+  <img src="./assets/sections/engineering.gif" width="100%" alt="Engineering interests: backend architecture, distributed systems, event-driven systems, database engineering, AI integration.">
+</picture>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
+  <img src="./assets/sections/section-divider.gif" width="100%" alt="">
+</picture>
+
+<img src="./assets/stats/dashboard.svg" width="100%" alt="GitHub activity: contribution graph, languages, repository statistics and recent pushes">
+
+<p align="right"><a href="https://github.com/AryanDevCodes?tab=overview"><img src="./assets/readme/live-contribution-graph.svg" width="100%" alt="Live contribution graph on GitHub"></a></p>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
+  <img src="./assets/sections/section-divider.gif" width="100%" alt="">
+</picture>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer/footer.svg">
+  <img src="./assets/footer/footer.gif" width="100%" alt="Game never over. Keep building. Insert coin to continue.">
+</picture>
+
+<p align="center">
+<a href="https://github.com/AryanDevCodes"><img src="./assets/footer/btn-github.svg" width="180" alt="GitHub"></a>
+<a href="https://linkedin.com/in/aryandevcodes"><img src="./assets/footer/btn-linkedin.svg" width="180" alt="LinkedIn"></a>
+<a href="https://aryandevcodes.me"><img src="./assets/footer/btn-portfolio.svg" width="180" alt="Portfolio"></a>
+</p>
