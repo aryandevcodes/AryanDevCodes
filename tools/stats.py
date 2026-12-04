@@ -11,9 +11,9 @@ from pixel import *
 USER = "AryanDevCodes"
 OUT = Path(__file__).resolve().parent.parent / "assets/stats/dashboard.svg"
 QUERY = """query($login:String!){user(login:$login){
- followers{totalCount}
+ followers{totalCount} following{totalCount}
  repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,orderBy:{field:PUSHED_AT,direction:DESC}){
-  totalCount nodes{name pushedAt stargazerCount languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}}}}
+  totalCount nodes{name pushedAt stargazerCount forkCount languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}}}}
  contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions
   contributionCalendar{totalContributions weeks{contributionDays{contributionCount weekday}}}}}}"""
 
@@ -42,7 +42,7 @@ def placeholder():
 def render(u):
     cc, repos = u["contributionsCollection"], u["repositories"]
     cal = cc["contributionCalendar"]
-    s = frame(218, f"{USER}: {cal['totalContributions']} contributions in the last year")
+    s = frame(252, f"{USER}: GitHub activity and repository statistics")
     s.text(14, 27, f"{cal['totalContributions']} CONTRIBUTIONS / LAST 12 MONTHS", GRN)
     weeks = cal["weeks"][-53:]
     peak = max((d["contributionCount"] for w in weeks for d in w["contributionDays"]), default=0) or 1
@@ -64,17 +64,23 @@ def render(u):
         s.rect(84, y+1, max(1, round(0.9*pct)), 5, (PUR, CYA, GRN, PNK, MUT)[i])
         s.text(180, y, f"{pct:.0f}%", MUT)
     s.text(230, 97, "REPOSITORY STATS", CYA)
-    rows = (("PUBLIC REPOS", repos["totalCount"]), ("STARS", sum(r["stargazerCount"] for r in repos["nodes"])),
-            ("FOLLOWERS", u["followers"]["totalCount"]), ("COMMITS / YR", cc["totalCommitContributions"]),
-            ("PRS / YR", cc["totalPullRequestContributions"]), ("ISSUES / YR", cc["totalIssueContributions"]))
+    rows = (("PUBLIC REPOS", repos["totalCount"]),
+            ("STARS", sum(r["stargazerCount"] for r in repos["nodes"])),
+            ("FORKS", sum(r["forkCount"] for r in repos["nodes"])),
+            ("FOLLOWERS", u["followers"]["totalCount"]),
+            ("FOLLOWING", u["following"]["totalCount"]),
+            ("COMMITS / YR", cc["totalCommitContributions"]),
+            ("PRS / YR", cc["totalPullRequestContributions"]),
+            ("ISSUES / YR", cc["totalIssueContributions"]))
     for i, (k, v) in enumerate(rows):
-        s.text(230, 110 + i*11, k, MUT); s.text(426 - width(str(v)), 110 + i*11, str(v), TXT)
-    s.rect(14, 179, 412, 1, BRD)
-    s.text(14, 186, "RECENTLY PUSHED", CYA)
+        y = 110 + i*10
+        s.text(230, y, k, MUT); s.text(426 - width(str(v)), y, str(v), TXT)
+    s.rect(14, 197, 412, 1, BRD)
+    s.text(14, 204, "RECENTLY PUSHED", CYA)
     recent = [r for r in repos["nodes"] if r["name"] != USER][:2]
     for i, r in enumerate(recent):
-        s.text(120, 186 + i*11, f"{r['name'][:36]}  {r['pushedAt'][:10]}", TXT)
-    s.text(14, 207, f"SYNCED {datetime.date.today().isoformat()}", MUT)
+        s.text(120, 204 + i*11, f"{r['name'][:36]}  {r['pushedAt'][:10]}", TXT)
+    s.text(14, 240, f"SYNCED {datetime.date.today().isoformat()}", MUT)
     s.save(OUT)
 
 if __name__ == "__main__":

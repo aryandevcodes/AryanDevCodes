@@ -10,7 +10,7 @@ Do not hand-edit generated art. Change `tools/build.py`, then run `python3 tools
 | Projects | `projects/*.gif` | `projects/*.svg` |
 | Footer | `footer/footer.gif` | `footer/footer.svg` |
 | Link buttons | none | `footer/btn-*.svg` |
-| Stats | none (data card) | `stats/dashboard.svg` |
+| Stats | none (data card: contributions, languages, repositories, stars, forks, followers, following and yearly activity) | `stats/dashboard.svg` |
 
 ## System
 - Colours and 5x7 font: `tools/pixel.py`. Text in art is drawn as pixels, so no web fonts are needed.
