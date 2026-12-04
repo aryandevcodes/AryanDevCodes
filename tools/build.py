@@ -2,7 +2,7 @@
 """Regenerates every art asset.  Usage:  python3 tools/build.py   (needs Pillow)"""
 import base64, math, random, textwrap
 from pathlib import Path
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 from pixel import *
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -385,7 +385,7 @@ def avatar(f):
     return im
 
 # ---------- export ----------
-def to_svg(im, path, title):
+def to_svg(im, path, title, portrait_box=None):
     """Merge equal-coloured pixel runs into one path per colour."""
     w, h = im.size; px = im.load(); runs = {}
     for y in range(h):
@@ -399,6 +399,18 @@ def to_svg(im, path, title):
     s.rect(0, 0, w, h, bg)
     s.paths += [(c, r) for c, r in runs.items() if c != bg]
     s.save(path)
+    if portrait_box and PORTRAIT.exists():
+        x, y, pw, ph = portrait_box
+        encoded = base64.b64encode(PORTRAIT.read_bytes()).decode("ascii")
+        svg = Path(path).read_text()
+        overlay = (
+            f'<defs><clipPath id="portrait-crop"><rect x="{x}" y="{y}" '
+            f'width="{pw}" height="{ph}"/></clipPath></defs>'
+            f'<image href="data:image/png;base64,{encoded}" x="{x}" y="{y}" '
+            f'width="{pw}" height="{ph}" preserveAspectRatio="xMidYMid slice" '
+            f'clip-path="url(#portrait-crop)"/>'
+        )
+        Path(path).write_text(svg.replace("</svg>", overlay + "</svg>"))
 
 def full_resolution_avatar_svg():
     if not PORTRAIT.exists():
@@ -412,8 +424,16 @@ def full_resolution_avatar_svg():
         f'<image href="data:image/png;base64,{encoded}" width="{w}" height="{h}" '
         f'preserveAspectRatio="xMidYMid meet"/></svg>\n')
 
-def export(fn, folder, name, title, still=0, svg=True, png=False):
+def export(fn, folder, name, title, still=0, svg=True, png=False, portrait_box=None):
     frames = [fn(f).resize((fn(0).width*2, fn(0).height*2), Image.NEAREST) for f in range(N)]
+    if portrait_box and PORTRAIT.exists():
+        x, y, pw, ph = portrait_box
+        with Image.open(PORTRAIT) as portrait:
+            full_res_portrait = ImageOps.fit(
+                portrait.convert("RGB"), (pw*2, ph*2), Image.Resampling.LANCZOS,
+                centering=(0.5, 0.5))
+        for frame in frames:
+            frame.paste(full_res_portrait, (x*2, y*2))
     # one shared palette for the whole loop = no colour flicker between frames
     strip = Image.new("RGB", (frames[0].width, frames[0].height*N))
     for i, fr in enumerate(frames): strip.paste(fr, (0, i*fr.height))
@@ -422,7 +442,7 @@ def export(fn, folder, name, title, still=0, svg=True, png=False):
     q = [fr.quantize(palette=pal, dither=Image.Dither.NONE) for fr in frames]
     out = A / folder
     q[0].save(out / f"{name}.gif", save_all=True, append_images=q[1:], duration=MS, loop=0, optimize=True, disposal=1)
-    if svg: to_svg(fn(still), out / f"{name}.svg", title)
+    if svg: to_svg(fn(still), out / f"{name}.svg", title, portrait_box)
     if png: frames[still].save(out / f"{name}-static.png", optimize=True)
 
 def button(name, label, c):
@@ -472,10 +492,12 @@ def readme_button(name, label, color):
 
 if __name__ == "__main__":
     S = 18   # frame used for stills: every element visible
-    export(hero, "hero", "hero", "Aryan Raj, Java Backend Developer. Building systems that stay correct under pressure.", S, png=True)
+    export(hero, "hero", "hero", "Aryan Raj, Java Backend Developer. Building systems that stay correct under pressure.", S, png=True,
+           portrait_box=(16, 38, 64, 72))
     export(avatar, "character", "avatar", "Player 01 avatar", 1, png=True)
     full_resolution_avatar_svg()
-    export(profile, "sections", "player-profile", "Character profile", 2)
+    export(profile, "sections", "player-profile", "Character profile", 2,
+           portrait_box=(17, 34, 64, 72))
     export(tech, "sections", "tech-arsenal", "Tech arsenal", 2)
     export(engineering, "sections", "engineering", "Engineering interests", 2)
     export(divider, "sections", "section-divider", "Section divider", 12)

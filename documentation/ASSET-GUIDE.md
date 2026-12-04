@@ -17,6 +17,7 @@ Do not hand-edit generated art. Change `tools/build.py`, then run `python3 tools
 - README captions and labels are generated as pixel-font SVGs in `assets/readme/`; GitHub strips custom CSS fonts from README HTML.
 - Canvas is 440 logical px, exported at 2x (880 px).
 - Loop: 24 frames at 125 ms (3 s). Change `N` and `MS` in `build.py`.
+- Hero and character-profile SVGs embed the full-resolution portrait in their framed avatar slots. Their GIF and static PNG variants use the portrait at the slot's native output resolution; GIF colors remain palette-limited for animation.
 - All motion is in GIFs; SVGs are deliberately static (no CSS, SMIL, filters or foreignObject).
 
 ## Common edits
