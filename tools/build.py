@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Regenerates every art asset.  Usage:  python3 tools/build.py   (needs Pillow)"""
-import math, random, textwrap
+import base64, math, random, textwrap
 from pathlib import Path
 from PIL import Image, ImageDraw
 from pixel import *
@@ -400,6 +400,18 @@ def to_svg(im, path, title):
     s.paths += [(c, r) for c, r in runs.items() if c != bg]
     s.save(path)
 
+def full_resolution_avatar_svg():
+    if not PORTRAIT.exists():
+        return
+    with Image.open(PORTRAIT) as portrait:
+        w, h = portrait.size
+    encoded = base64.b64encode(PORTRAIT.read_bytes()).decode("ascii")
+    (A / "character" / "avatar.svg").write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
+        f'viewBox="0 0 {w} {h}" role="img"><title>Player 01 pixel avatar</title>'
+        f'<image href="data:image/png;base64,{encoded}" width="{w}" height="{h}" '
+        f'preserveAspectRatio="xMidYMid meet"/></svg>\n')
+
 def export(fn, folder, name, title, still=0, svg=True, png=False):
     frames = [fn(f).resize((fn(0).width*2, fn(0).height*2), Image.NEAREST) for f in range(N)]
     # one shared palette for the whole loop = no colour flicker between frames
@@ -462,6 +474,7 @@ if __name__ == "__main__":
     S = 18   # frame used for stills: every element visible
     export(hero, "hero", "hero", "Aryan Raj, Java Backend Developer. Building systems that stay correct under pressure.", S, png=True)
     export(avatar, "character", "avatar", "Player 01 avatar", 1, png=True)
+    full_resolution_avatar_svg()
     export(profile, "sections", "player-profile", "Character profile", 2)
     export(tech, "sections", "tech-arsenal", "Tech arsenal", 2)
     export(engineering, "sections", "engineering", "Engineering interests", 2)

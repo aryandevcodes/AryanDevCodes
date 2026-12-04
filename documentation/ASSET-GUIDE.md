@@ -5,7 +5,7 @@ Do not hand-edit generated art. Change `tools/build.py`, then run `python3 tools
 | Asset | Animated | Static fallback |
 |---|---|---|
 | Hero | `hero/hero.gif` | `hero/hero-static.png`, `hero/hero.svg` |
-| Avatar (spare, not used in README) | `character/avatar.gif` | `character/avatar-static.png`, `.svg` |
+| Avatar (full-resolution SVG plus animated scenes) | `character/avatar.gif` | `character/avatar-static.png`, full-resolution `character/avatar.svg` |
 | Profile, tech, engineering, divider | `sections/*.gif` | `sections/*.svg` |
 | Projects | `projects/*.gif` | `projects/*.svg` |
 | Footer | `footer/footer.gif` | `footer/footer.svg` |
