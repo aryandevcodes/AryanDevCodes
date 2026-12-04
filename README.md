@@ -4,7 +4,6 @@
 </picture>
 
 <p align="center">
-<img src="./assets/character/avatar.svg" width="220" alt="Aryan Raj pixel-art avatar"><br>
 <img src="./assets/readme/role.svg" width="100%" alt="Java Backend Developer | Software Engineer"><br>
 <a href="https://aryandevcodes.me"><img src="./assets/footer/btn-portfolio.svg" width="120" alt="Portfolio"></a>
 <a href="https://linkedin.com/in/aryandevcodes"><img src="./assets/footer/btn-linkedin.svg" width="120" alt="LinkedIn"></a>
