@@ -71,8 +71,6 @@
 
 <img src="./assets/stats/dashboard.svg" width="100%" alt="GitHub activity: contribution graph, languages, public repositories, stars, forks, followers, following, yearly commits, pull requests, issues and recent pushes">
 
-<p align="right"><a href="https://github.com/AryanDevCodes?tab=overview"><img src="./assets/readme/live-contribution-graph.svg" width="100%" alt="Live contribution graph on GitHub"></a></p>
-
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
   <img src="./assets/sections/section-divider.gif" width="100%" alt="">
