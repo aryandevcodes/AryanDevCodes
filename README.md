@@ -5,11 +5,7 @@
 
 <p align="center">
 <img src="./assets/readme/role.svg" width="100%" alt="Java Backend Developer | Software Engineer"><br>
-<a href="https://aryandevcodes.me"><img src="./assets/footer/btn-portfolio.svg" width="120" alt="Portfolio"></a>
-<a href="https://linkedin.com/in/aryandevcodes"><img src="./assets/footer/btn-linkedin.svg" width="120" alt="LinkedIn"></a>
-<a href="https://github.com/AryanDevCodes"><img src="./assets/footer/btn-github.svg" width="120" alt="GitHub"></a>
-</p>
-
+  
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
   <img src="./assets/sections/section-divider.gif" width="100%" alt="">
@@ -43,10 +39,6 @@
 </a>
 
 <img src="./assets/readme/double-ledger.svg" width="100%" alt="Double Ledger: an immutable double-entry ledger and payment backend focused on transaction correctness, payment idempotency and secure financial operations. Java 21, Spring Boot, PostgreSQL, Spring Security, JWT, React, TypeScript.">
-<p align="center">
-<a href="https://github.com/AryanDevCodes/Bank-Ledger-Payment-Engine"><img src="./assets/readme/repository.svg" width="120" alt="Repository"></a>
-<a href="https://ledgerlypay.vercel.app/"><img src="./assets/readme/live-demo.svg" width="120" alt="Live demo"></a>
-</p>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/syncora.svg">
