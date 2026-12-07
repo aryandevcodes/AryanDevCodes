@@ -81,8 +81,6 @@
   <img src="./assets/footer/footer.gif" width="100%" alt="Game never over. Keep building. Insert coin to continue.">
 </picture>
 
-<p align="center">
-<a href="https://github.com/AryanDevCodes"><img src="./assets/footer/btn-github.svg" width="180" alt="GitHub"></a>
 <a href="https://linkedin.com/in/aryandevcodes"><img src="./assets/footer/btn-linkedin.svg" width="180" alt="LinkedIn"></a>
 <a href="https://aryandevcodes.me"><img src="./assets/footer/btn-portfolio.svg" width="180" alt="Portfolio"></a>
 </p>
