@@ -1,86 +1,48 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero/hero-static.png">
-  <img src="./assets/hero/hero.gif" width="100%" alt="System initialized. Player 01: Aryan Raj, Java Backend Developer. Building systems that stay correct under pressure.">
-</picture>
-
-<p align="center">
-<img src="./assets/readme/role.svg" width="100%" alt="Java Backend Developer | Software Engineer"><br>
-  
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
-  <img src="./assets/sections/section-divider.gif" width="100%" alt="">
+  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/hero.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./still/hero.svg">
+  <source media="(max-width: 900px)" srcset="./mobile/hero.svg">
+  <img src="./hero.svg" width="900" alt="Orion Terminal. Aryan Raj, @aryandevcodes. Java backend developer in India.">
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/player-profile.svg">
-  <img src="./assets/sections/player-profile.gif" width="100%" alt="Character profile. Aryan Raj, software engineer specialising in Java backend development. B.Tech in AI and Machine Learning (2026), India. Interests: distributed systems, event-driven systems, databases, AI integration.">
+  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/about.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./still/about.svg">
+  <source media="(max-width: 900px)" srcset="./mobile/about.svg">
+  <img src="./about.svg" width="900" alt="Operator dossier. I build Java backends with Spring Boot, PostgreSQL, and AWS. I’m exploring distributed systems, microservices, and AI engineering.">
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
-  <img src="./assets/sections/section-divider.gif" width="100%" alt="">
+  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/stack.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./still/stack.svg">
+  <source media="(max-width: 900px)" srcset="./mobile/stack.svg">
+  <img src="./stack.svg" width="900" alt="Tech loadout. Languages. Java, TypeScript, Python, SQL. Spring backend. Spring Boot, Spring Security, Spring Data JPA, Hibernate, OpenAPI. Data and messaging. PostgreSQL, Redis, Apache Kafka, Ably. Web client. React, Vite, Tailwind CSS. Cloud and delivery. AWS, Docker, Git, GitHub Actions, Linux. AI tools. Spring AI, Groq.">
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/tech-arsenal.svg">
-  <img src="./assets/sections/tech-arsenal.gif" width="100%" alt="Tech arsenal. Languages: Java, Python, SQL. Backend: Spring Boot, Spring Security, Spring Data JPA, Hibernate. Data and messaging: PostgreSQL, Redis, Apache Kafka. Tools: Docker, Git, GitHub Actions, Linux, AWS fundamentals.">
+  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/projects.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./still/projects.svg">
+  <source media="(max-width: 900px)" srcset="./mobile/projects.svg">
+  <img src="./projects.svg" width="900" alt="Mission board. Double Ledger uses idempotent UPI payments with paired debit and credit entries and ordered account locking. Syncora provides real-time chat, video calls, and a shared whiteboard. CiviGuard supports citizen incident reporting and role-based case management.">
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
-  <img src="./assets/sections/section-divider.gif" width="100%" alt="">
-</picture>
-
-<a href="https://github.com/AryanDevCodes/Bank-Ledger-Payment-Engine">
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/double-ledger.svg">
-  <img src="./assets/projects/double-ledger.gif" width="100%" alt="Mission 01: Double Ledger">
-</picture>
-</a>
-
-<img src="./assets/readme/double-ledger.svg" width="100%" alt="Double Ledger: an immutable double-entry ledger and payment backend focused on transaction correctness, payment idempotency and secure financial operations. Java 21, Spring Boot, PostgreSQL, Spring Security, JWT, React, TypeScript.">
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/syncora.svg">
-  <img src="./assets/projects/syncora.gif" width="100%" alt="Mission 02: Syncora">
-</picture>
-
-<img src="./assets/readme/syncora.svg" width="100%" alt="Syncora: a real-time collaboration platform exploring event-driven architecture. Spring Boot, Apache Kafka.">
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/rag-chatbot.svg">
-  <img src="./assets/projects/rag-chatbot.gif" width="100%" alt="Mission 03: RAG Chatbot">
-</picture>
-
-<img src="./assets/readme/rag-chatbot.svg" width="100%" alt="RAG Chatbot: a document-based AI assistant using retrieval-augmented generation. Spring AI, PostgreSQL, pgvector.">
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
-  <img src="./assets/sections/section-divider.gif" width="100%" alt="">
+  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/activity.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./still/activity.svg">
+  <source media="(max-width: 900px)" srcset="./mobile/activity.svg">
+  <img src="./activity.svg" width="900" alt="Contribution radar and daily calendar from 7 Dec 2025 to 9 Dec 2026. 283 contributions across 63 active days.">
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/engineering.svg">
-  <img src="./assets/sections/engineering.gif" width="100%" alt="Engineering interests: backend architecture, distributed systems, event-driven systems, database engineering, AI integration.">
+  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/connect.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./still/connect.svg">
+  <source media="(max-width: 900px)" srcset="./mobile/connect.svg">
+  <img src="./connect.svg" width="900" alt="Comms network. GitHub at github.com/aryandevcodes, LinkedIn at linkedin.com/in/aryandevcodes, portfolio at aryandevcodes.me, and X at x.com/aryandevcodes.">
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
-  <img src="./assets/sections/section-divider.gif" width="100%" alt="">
+  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/closing.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./still/closing.svg">
+  <source media="(max-width: 900px)" srcset="./mobile/closing.svg">
+  <img src="./closing.svg" width="900" alt="Orion Terminal. Keep the channel open. See you on the wire.">
 </picture>
-
-<img src="./assets/stats/dashboard.svg" width="100%" alt="GitHub activity: contribution graph, languages, public repositories, stars, forks, followers, following, yearly commits, pull requests, issues and recent pushes">
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sections/section-divider.svg">
-  <img src="./assets/sections/section-divider.gif" width="100%" alt="">
-</picture>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer/footer.svg">
-  <img src="./assets/footer/footer.gif" width="100%" alt="Game never over. Keep building. Insert coin to continue.">
-</picture>
-
-<a href="https://linkedin.com/in/aryandevcodes"><img src="./assets/footer/btn-linkedin.svg" width="180" alt="LinkedIn"></a>
-<a href="https://aryandevcodes.me"><img src="./assets/footer/btn-portfolio.svg" width="180" alt="Portfolio"></a>
-</p>

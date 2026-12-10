@@ -1,0 +1,965 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="424" viewBox="0 0 900 424" role="img" aria-labelledby="title description">
+  <title id="title">Contribution radar</title>
+  <desc id="description">Contribution radar and daily calendar from 7 Dec 2025 to 9 Dec 2026. 283 contributions across 63 active days.</desc>
+  <style>
+    :root {
+      --bg: #0b1425;
+      --panel: #121e32;
+      --raised: #192945;
+      --ink: #f2f7fe;
+      --muted: #b8cadf;
+      --quiet: #a2b8cf;
+      --line: #334967;
+      --grid: #344b67;
+      --hero-a: #1d3554;
+      --hero-b: #0a1221;
+      --skyline: #192d47;
+      --sky-edge: #345977;
+      --cyan: #79e8f5;
+      --pink: #ffa4d8;
+      --lime: #daef9a;
+      --violet: #c5b7ff;
+      --cyan-panel: #123247;
+      --pink-panel: #372640;
+      --lime-panel: #2a382f;
+      --level0: #263952;
+      --level1: #315978;
+      --level2: #3b859c;
+      --level3: #6bd1da;
+      --level4: #c9ee9a;
+      --highlight: #a6e6ef;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+      --bg: #eef3fa;
+      --panel: #fcfdff;
+      --raised: #e0e9f5;
+      --ink: #14253c;
+      --muted: #3b4f67;
+      --quiet: #465e77;
+      --line: #a9bad1;
+      --grid: #a1b8d0;
+      --hero-a: #f3f7ff;
+      --hero-b: #cbdcee;
+      --skyline: #c2d2e6;
+      --sky-edge: #8aa7c5;
+      --cyan: #005a70;
+      --pink: #8f215d;
+      --lime: #345313;
+      --violet: #593991;
+      --cyan-panel: #d5edf3;
+      --pink-panel: #f5dfee;
+      --lime-panel: #e3edce;
+      --level0: #d0dceb;
+      --level1: #9ebbd0;
+      --level2: #5d9eb2;
+      --level3: #217d8c;
+      --level4: #3f611c;
+      --highlight: #ffffff;
+      }
+    }
+    .ink { fill: var(--ink); }
+    .muted { fill: var(--muted); }
+    .quiet { fill: var(--quiet); }
+    .cyan { fill: var(--cyan); }
+    .pink { fill: var(--pink); }
+    .lime { fill: var(--lime); }
+    .violet { fill: var(--violet); }
+    .display { letter-spacing: -.045em; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    .eyebrow { font-family: ui-monospace, Consolas, "Liberation Mono", monospace; letter-spacing: .075em; }
+    a:hover .link-border, a:focus-visible .link-border { stroke: var(--cyan); stroke-width: 2; }
+    @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
+:root { --bg: #080a17; --panel: #10142a; --raised: #191e39; --ink: #f5f8ff; --muted: #c2cee8; --quiet: #a8b6d4; --line: #3e4d73; --grid: #273457; --cyan: #55f4ff; --pink: #ff80cd; --lime: #d6fa72; --violet: #c1adff; --cyan-panel: #11263a; --pink-panel: #331c42; --lime-panel: #273225; --level0: #262d49; --level1: #345479; --level2: #39849f; --level3: #69dce6; --level4: #d6fa72; --shine: #e0ffff; --city-far: #161d3b; --city-near: #10172e; }
+@media (prefers-color-scheme: light) { :root { --bg: #eef1fa; --panel: #f8faff; --raised: #dce5f5; --ink: #15243d; --muted: #3b4c69; --quiet: #495b78; --line: #a2b2ce; --grid: #b6c5dc; --cyan: #005f77; --pink: #932569; --lime: #395710; --violet: #553998; --cyan-panel: #d5eef5; --pink-panel: #f1ddeb; --lime-panel: #e3efcd; --level0: #d5deef; --level1: #9ebdd3; --level2: #5898b4; --level3: #217a91; --level4: #395710; --shine: #ffffff; --city-far: #c0cee9; --city-near: #adbedb; } }
+
+    * { animation: none !important; }
+    .calm { display: inline !important; }
+</style>
+  <defs>
+<clipPath id="frame"><rect x="1.3" y="1.3" width="897.4" height="421.4" rx="21" fill="white"/></clipPath>
+
+    <linearGradient id="field" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop stop-color="var(--cyan-panel)"/>
+      <stop offset=".45" stop-color="var(--bg)"/>
+      <stop offset="1" stop-color="var(--pink-panel)"/>
+    </linearGradient>
+    <linearGradient id="scan-gradient" x1="0%" x2="0%" y1="0%" y2="100%">
+      <stop stop-color="var(--cyan)" stop-opacity="0"/>
+      <stop offset=".83" stop-color="var(--cyan)" stop-opacity=".16"/>
+      <stop offset="1" stop-color="var(--cyan)" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="trace">
+      <stop stop-color="var(--cyan)" stop-opacity="0"/>
+      <stop offset=".53" stop-color="var(--cyan)"/>
+      <stop offset="1" stop-color="var(--pink)"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="var(--cyan)" stop-opacity=".24"/>
+      <stop offset="1" stop-color="var(--cyan)" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="matrix" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M0 25V0H25" fill="none" stroke="var(--grid)" stroke-opacity=".54"/>
+      <circle cx="1" cy="1" r="1.1" fill="var(--line)" opacity=".55"/>
+    </pattern>
+    <filter id="neon" x="-90%" y="-90%" width="280%" height="280%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2.2" result="halo"/>
+      <feMerge><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="spectral" x="-15%" y="-45%" width="130%" height="190%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".03 .55" numOctaves="1" seed="8" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+      <feColorMatrix type="saturate" values="1.5"/>
+      <feOffset dx="2.6" dy="0" result="shift"/>
+      <feBlend in="SourceGraphic" in2="shift" mode="screen"/>
+      <feDropShadow dx="-2" dy="0" stdDeviation="1" flood-color="#ff4fda" flood-opacity=".40"/>
+    </filter>
+
+  </defs>
+<rect x="0.65" y="0.65" width="898.7" height="422.7" rx="22" fill="var(--bg)" stroke="var(--line)" stroke-width="1.3"/>
+<g clip-path="url(#frame)">
+<rect x="1" y="1" width="898" height="422" rx="0" fill="url(#field)"/>
+<rect x="1" y="1" width="898" height="422" rx="0" fill="url(#matrix)" opacity=".56"/>
+<path d="M4 4H875l21 21V420H25l-21 -21Z" fill="none" stroke="var(--line)" stroke-width="1.6" opacity=".80"/>
+<path d="M4 56V18l14-14h81" fill="none" stroke="var(--lime)" stroke-width="2" opacity=".8"/>
+<path d="M896 387V420h-89" fill="none" stroke="var(--lime)" stroke-width="2" opacity=".8"/>
+<path d="M25 420H108" fill="none" stroke="var(--line)" stroke-width="2" opacity=".8"/>
+<text x="34" y="59" class="ink display" font-size="43" font-weight="807">Contribution radar</text>
+<path d="M34 74h68l9 7H813l8-7h45" fill="none" stroke="var(--line)" stroke-width="1.3"/>
+<path d="M34 74h57" fill="none" stroke="var(--lime)" stroke-width="2.4"/>
+<text x="866" y="58" class="quiet mono" font-size="16" text-anchor="end">7 Dec 2025 – 9 Dec 2026</text>
+<g transform="translate(205 227)">
+<circle cx="0" cy="0" r="115" fill="var(--panel)" stroke="var(--line)"/>
+<circle cx="0" cy="0" r="92.0" fill="none" stroke="var(--grid)" stroke-dasharray="2 5"/>
+<circle cx="0" cy="0" r="66.69999999999999" fill="none" stroke="var(--grid)" stroke-dasharray="2 5"/>
+<circle cx="0" cy="0" r="40.25" fill="none" stroke="var(--grid)" stroke-dasharray="2 5"/>
+<path d="M-115 0H115M0 -115V115" fill="none" stroke="var(--grid)" opacity=".6"/>
+<g>
+<title>Week 1 · 0 contributions</title>
+<circle cx="0.00" cy="-39.10" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 2 · 10 contributions</title>
+<path d="M4.62 -38.83L6.58 -55.26" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 3 · 15 contributions</title>
+<path d="M9.18 -38.01L15.01 -62.13" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 4 · 41 contributions</title>
+<path d="M13.61 -36.65L37.24 -100.26" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 5 · 9 contributions</title>
+<path d="M17.85 -34.79L24.66 -48.04" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 6 · 0 contributions</title>
+<circle cx="21.84" cy="-32.43" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 7 · 4 contributions</title>
+<path d="M25.53 -29.62L29.85 -34.63" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 8 · 5 contributions</title>
+<path d="M28.85 -26.39L34.95 -31.98" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 9 · 6 contributions</title>
+<path d="M31.77 -22.79L39.84 -28.58" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 10 · 6 contributions</title>
+<path d="M34.24 -18.88L42.94 -23.67" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 11 · 5 contributions</title>
+<path d="M36.23 -14.69L43.90 -17.80" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 12 · 0 contributions</title>
+<circle cx="37.72" cy="-10.31" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 13 · 22 contributions</title>
+<path d="M38.67 -5.77L74.68 -11.15" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 14 · 1 contributions</title>
+<path d="M39.08 -1.16L40.74 -1.21" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 15 · 7 contributions</title>
+<path d="M38.95 3.47L50.48 4.50" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 16 · 0 contributions</title>
+<circle cx="38.26" cy="8.05" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 17 · 2 contributions</title>
+<path d="M37.04 12.52L40.18 13.58" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 18 · 3 contributions</title>
+<path d="M35.30 16.82L39.78 18.95" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 19 · 0 contributions</title>
+<circle cx="33.06" cy="20.87" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 20 · 0 contributions</title>
+<circle cx="30.36" cy="24.64" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 21 · 0 contributions</title>
+<circle cx="27.24" cy="28.05" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 22 · 0 contributions</title>
+<circle cx="23.73" cy="31.08" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 23 · 0 contributions</title>
+<circle cx="19.88" cy="33.67" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 24 · 2 contributions</title>
+<path d="M15.76 35.78L17.10 38.81" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 25 · 0 contributions</title>
+<circle cx="11.42" cy="37.40" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 26 · 0 contributions</title>
+<circle cx="6.92" cy="38.48" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 27 · 0 contributions</title>
+<circle cx="2.32" cy="39.03" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 28 · 0 contributions</title>
+<circle cx="-2.32" cy="39.03" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 29 · 3 contributions</title>
+<path d="M-6.92 38.48L-7.79 43.37" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 30 · 18 contributions</title>
+<path d="M-11.42 37.40L-20.12 65.88" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 31 · 0 contributions</title>
+<circle cx="-15.76" cy="35.78" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 32 · 0 contributions</title>
+<circle cx="-19.88" cy="33.67" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 33 · 11 contributions</title>
+<path d="M-23.73 31.08L-34.77 45.55" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 34 · 25 contributions</title>
+<path d="M-27.24 28.05L-56.05 57.74" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 35 · 5 contributions</title>
+<path d="M-30.36 24.64L-36.79 29.85" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 36 · 0 contributions</title>
+<circle cx="-33.06" cy="20.87" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 37 · 1 contributions</title>
+<path d="M-35.30 16.82L-36.79 17.53" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 38 · 5 contributions</title>
+<path d="M-37.04 12.52L-44.88 15.17" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 39 · 0 contributions</title>
+<circle cx="-38.26" cy="8.05" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 40 · 1 contributions</title>
+<path d="M-38.95 3.47L-40.59 3.62" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 41 · 4 contributions</title>
+<path d="M-39.08 -1.16L-45.70 -1.35" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 42 · 4 contributions</title>
+<path d="M-38.67 -5.77L-45.22 -6.75" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 43 · 0 contributions</title>
+<circle cx="-37.72" cy="-10.31" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 44 · 0 contributions</title>
+<circle cx="-36.23" cy="-14.69" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 45 · 0 contributions</title>
+<circle cx="-34.24" cy="-18.88" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 46 · 4 contributions</title>
+<path d="M-31.77 -22.79L-37.15 -26.65" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 47 · 0 contributions</title>
+<circle cx="-28.85" cy="-26.39" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 48 · 0 contributions</title>
+<circle cx="-25.53" cy="-29.62" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 49 · 10 contributions</title>
+<path d="M-21.84 -32.43L-31.09 -46.16" fill="none" stroke="var(--cyan)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 50 · 0 contributions</title>
+<circle cx="-17.85" cy="-34.79" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 51 · 0 contributions</title>
+<circle cx="-13.61" cy="-36.65" r="1" fill="var(--grid)"/>
+</g>
+<g>
+<title>Week 52 · 28 contributions</title>
+<path d="M-9.18 -38.01L-20.07 -83.05" fill="none" stroke="var(--lime)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<g>
+<title>Week 53 · 26 contributions</title>
+<path d="M-4.62 -38.83L-9.71 -81.55" fill="none" stroke="var(--lime)" stroke-width="3.4" stroke-linecap="round" opacity=".88"/>
+</g>
+<circle cx="0" cy="0" r="3.7" fill="var(--cyan)"/>
+</g>
+<g transform="translate(205 227)">
+<path d="M122.00 0.00L128.00 0.00" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M117.84 31.58L123.64 33.13" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M105.66 61.00L110.85 64.00" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M86.27 86.27L90.51 90.51" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M61.00 105.66L64.00 110.85" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M31.58 117.84L33.13 123.64" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M0.00 122.00L0.00 128.00" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M-31.58 117.84L-33.13 123.64" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M-61.00 105.66L-64.00 110.85" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M-86.27 86.27L-90.51 90.51" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M-105.66 61.00L-110.85 64.00" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M-117.84 31.58L-123.64 33.13" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M-122.00 0.00L-128.00 0.00" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M-117.84 -31.58L-123.64 -33.13" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M-105.66 -61.00L-110.85 -64.00" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M-86.27 -86.27L-90.51 -90.51" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M-61.00 -105.66L-64.00 -110.85" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M-31.58 -117.84L-33.13 -123.64" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M-0.00 -122.00L-0.00 -128.00" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M31.58 -117.84L33.13 -123.64" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M61.00 -105.66L64.00 -110.85" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M86.27 -86.27L90.51 -90.51" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M105.66 -61.00L110.85 -64.00" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+<path d="M117.84 -31.58L123.64 -33.13" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".68"/>
+</g>
+<text x="205" y="371" class="muted" font-size="17" text-anchor="middle">Weekly totals, clockwise</text>
+<circle cx="64" cy="392" r="4.5" fill="var(--cyan)"/>
+<text x="77" y="397" class="muted" font-size="16.5">Earlier weeks</text>
+<circle cx="231" cy="392" r="4.5" fill="var(--lime)"/>
+<text x="244" y="397" class="muted" font-size="16.5">Latest 2 weeks</text>
+<path d="M391 100H611l12 12V183H403l-12 -12Z" fill="var(--panel)" stroke="var(--cyan)" stroke-opacity=".38" stroke-width="1.2"/>
+<text x="405" y="148" class="cyan display" font-size="42" font-weight="835">283</text>
+<text x="406" y="170" class="muted" font-size="16.5">Contributions</text>
+<circle cx="603" cy="118" r="5.609999999999999" fill="none" stroke="var(--cyan)" opacity=".38"/>
+<circle cx="603" cy="118" r="2.21" fill="var(--cyan)" opacity=".75"/>
+<path d="M636 100H854l12 12V183H648l-12 -12Z" fill="var(--panel)" stroke="var(--lime)" stroke-opacity=".38" stroke-width="1.2"/>
+<text x="650" y="148" class="lime display" font-size="42" font-weight="835">63</text>
+<text x="651" y="170" class="muted" font-size="16.5">Active days</text>
+<circle cx="846" cy="118" r="5.609999999999999" fill="none" stroke="var(--lime)" opacity=".38"/>
+<circle cx="846" cy="118" r="2.21" fill="var(--lime)" opacity=".75"/>
+<path d="M391 200H854l12 12V392H403l-12 -12Z" fill="var(--panel)" stroke="var(--lime)" stroke-opacity=".38" stroke-width="1.2"/>
+<text x="405" y="230" class="ink" font-size="23" font-weight="720">Daily contributions</text>
+<rect x="404.0" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="404.0" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="404.0" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="404.0" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="404.0" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="404.0" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="404.0" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="412.47" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="412.47" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2025-12-16 · 3 contributions</title>
+<rect x="412.47" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<g>
+<title>2025-12-17 · 5 contributions</title>
+<rect x="412.47" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<rect x="412.47" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2025-12-19 · 2 contributions</title>
+<rect x="412.47" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="412.47" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2025-12-21 · 3 contributions</title>
+<rect x="420.94" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="420.94" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="420.94" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="420.94" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2025-12-25 · 2 contributions</title>
+<rect x="420.94" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<g>
+<title>2025-12-26 · 9 contributions</title>
+<rect x="420.94" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level3)"/>
+</g>
+<g>
+<title>2025-12-27 · 1 contributions</title>
+<rect x="420.94" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<g>
+<title>2025-12-28 · 24 contributions</title>
+<rect x="429.42" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level4)"/>
+</g>
+<g>
+<title>2025-12-29 · 2 contributions</title>
+<rect x="429.42" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<g>
+<title>2025-12-30 · 3 contributions</title>
+<rect x="429.42" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="429.42" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-01-01 · 6 contributions</title>
+<rect x="429.42" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<rect x="429.42" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-01-03 · 6 contributions</title>
+<rect x="429.42" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<g>
+<title>2026-01-04 · 6 contributions</title>
+<rect x="437.89" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<rect x="437.89" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="437.89" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="437.89" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="437.89" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="437.89" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-01-10 · 3 contributions</title>
+<rect x="437.89" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="446.36" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="446.36" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="446.36" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="446.36" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="446.36" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="446.36" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="446.36" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="454.83" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="454.83" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="454.83" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="454.83" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="454.83" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="454.83" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-01-24 · 4 contributions</title>
+<rect x="454.83" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<rect x="463.3" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="463.3" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-01-27 · 4 contributions</title>
+<rect x="463.3" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<g>
+<title>2026-01-28 · 1 contributions</title>
+<rect x="463.3" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="463.3" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="463.3" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="463.3" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-02-01 · 3 contributions</title>
+<rect x="471.77" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="471.77" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="471.77" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="471.77" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="471.77" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-02-06 · 1 contributions</title>
+<rect x="471.77" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<g>
+<title>2026-02-07 · 2 contributions</title>
+<rect x="471.77" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="480.25" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-02-09 · 1 contributions</title>
+<rect x="480.25" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="480.25" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-02-11 · 1 contributions</title>
+<rect x="480.25" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<g>
+<title>2026-02-12 · 4 contributions</title>
+<rect x="480.25" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<rect x="480.25" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="480.25" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="488.72" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="488.72" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-02-17 · 4 contributions</title>
+<rect x="488.72" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<rect x="488.72" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-02-19 · 1 contributions</title>
+<rect x="488.72" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="488.72" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="488.72" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="497.19" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="497.19" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="497.19" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="497.19" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="497.19" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="497.19" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="497.19" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="505.66" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="505.66" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-03-03 · 7 contributions</title>
+<rect x="505.66" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<g>
+<title>2026-03-04 · 4 contributions</title>
+<rect x="505.66" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<g>
+<title>2026-03-05 · 9 contributions</title>
+<rect x="505.66" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level3)"/>
+</g>
+<g>
+<title>2026-03-06 · 2 contributions</title>
+<rect x="505.66" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="505.66" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-03-08 · 1 contributions</title>
+<rect x="514.13" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="514.13" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="514.13" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="514.13" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="514.13" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="514.13" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="514.13" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="522.6" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="522.6" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-03-17 · 1 contributions</title>
+<rect x="522.6" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="522.6" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="522.6" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="522.6" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-03-21 · 6 contributions</title>
+<rect x="522.6" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<rect x="531.08" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="531.08" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="531.08" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="531.08" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="531.08" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="531.08" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="531.08" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="539.55" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="539.55" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="539.55" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-04-01 · 2 contributions</title>
+<rect x="539.55" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="539.55" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="539.55" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="539.55" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="548.02" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="548.02" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="548.02" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="548.02" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-04-09 · 1 contributions</title>
+<rect x="548.02" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<g>
+<title>2026-04-10 · 2 contributions</title>
+<rect x="548.02" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="548.02" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="556.49" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="556.49" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="556.49" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="556.49" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="556.49" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="556.49" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="556.49" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="564.96" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="564.96" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="564.96" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="564.96" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="564.96" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="564.96" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="564.96" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="573.43" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="573.43" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="573.43" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="573.43" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="573.43" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="573.43" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="573.43" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="581.91" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="581.91" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="581.91" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="581.91" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="581.91" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="581.91" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="581.91" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="590.38" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="590.38" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="590.38" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="590.38" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="590.38" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="590.38" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="590.38" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="598.85" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="598.85" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="598.85" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="598.85" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="598.85" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="598.85" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-05-23 · 2 contributions</title>
+<rect x="598.85" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="607.32" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="607.32" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="607.32" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="607.32" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="607.32" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="607.32" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="607.32" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="615.79" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="615.79" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="615.79" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="615.79" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="615.79" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="615.79" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="615.79" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="624.26" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="624.26" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="624.26" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="624.26" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="624.26" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="624.26" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="624.26" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="632.74" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="632.74" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="632.74" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="632.74" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="632.74" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="632.74" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="632.74" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="641.21" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-06-22 · 3 contributions</title>
+<rect x="641.21" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="641.21" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="641.21" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="641.21" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="641.21" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="641.21" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-06-28 · 7 contributions</title>
+<rect x="649.68" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<rect x="649.68" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-06-30 · 1 contributions</title>
+<rect x="649.68" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="649.68" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-07-02 · 3 contributions</title>
+<rect x="649.68" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="649.68" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-07-04 · 7 contributions</title>
+<rect x="649.68" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<rect x="658.15" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="658.15" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="658.15" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="658.15" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="658.15" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="658.15" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="658.15" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="666.62" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="666.62" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="666.62" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="666.62" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="666.62" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="666.62" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="666.62" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-07-19 · 11 contributions</title>
+<rect x="675.09" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level3)"/>
+</g>
+<rect x="675.09" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="675.09" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="675.09" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="675.09" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="675.09" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="675.09" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-07-26 · 1 contributions</title>
+<rect x="683.57" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<g>
+<title>2026-07-27 · 24 contributions</title>
+<rect x="683.57" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level4)"/>
+</g>
+<rect x="683.57" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="683.57" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="683.57" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="683.57" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="683.57" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="692.04" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="692.04" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-08-04 · 3 contributions</title>
+<rect x="692.04" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="692.04" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-08-06 · 2 contributions</title>
+<rect x="692.04" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="692.04" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="692.04" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="700.51" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="700.51" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="700.51" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="700.51" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="700.51" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="700.51" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="700.51" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-08-16 · 1 contributions</title>
+<rect x="708.98" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="708.98" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="708.98" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="708.98" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="708.98" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="708.98" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="708.98" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="717.45" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-08-24 · 1 contributions</title>
+<rect x="717.45" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="717.45" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="717.45" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-08-27 · 4 contributions</title>
+<rect x="717.45" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<rect x="717.45" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="717.45" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="725.92" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="725.92" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="725.92" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="725.92" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="725.92" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="725.92" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="725.92" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="734.4" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="734.4" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="734.4" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="734.4" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="734.4" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-09-11 · 1 contributions</title>
+<rect x="734.4" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="734.4" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-09-13 · 1 contributions</title>
+<rect x="742.87" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<g>
+<title>2026-09-14 · 3 contributions</title>
+<rect x="742.87" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="742.87" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="742.87" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="742.87" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="742.87" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="742.87" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="751.34" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="751.34" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-09-22 · 1 contributions</title>
+<rect x="751.34" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<g>
+<title>2026-09-23 · 3 contributions</title>
+<rect x="751.34" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="751.34" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="751.34" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="751.34" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="759.81" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="759.81" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="759.81" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="759.81" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="759.81" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="759.81" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="759.81" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="768.28" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="768.28" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="768.28" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="768.28" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="768.28" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="768.28" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="768.28" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="776.75" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="776.75" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="776.75" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="776.75" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="776.75" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="776.75" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="776.75" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="785.23" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="785.23" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-10-20 · 3 contributions</title>
+<rect x="785.23" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="785.23" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-10-22 · 1 contributions</title>
+<rect x="785.23" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level1)"/>
+</g>
+<rect x="785.23" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="785.23" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="793.7" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="793.7" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="793.7" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="793.7" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="793.7" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="793.7" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="793.7" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="802.17" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="802.17" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="802.17" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="802.17" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="802.17" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="802.17" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="802.17" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="810.64" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="810.64" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="810.64" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="810.64" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-11-12 · 10 contributions</title>
+<rect x="810.64" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level3)"/>
+</g>
+<rect x="810.64" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="810.64" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="819.11" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="819.11" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="819.11" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="819.11" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="819.11" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="819.11" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="819.11" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="827.58" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="827.58" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="827.58" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="827.58" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="827.58" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="827.58" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="827.58" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="836.06" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="836.06" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="836.06" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="836.06" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<rect x="836.06" y="295.89" width="6.57" height="6.57" rx="1.1" fill="var(--level0)"/>
+<g>
+<title>2026-12-04 · 13 contributions</title>
+<rect x="836.06" y="304.36" width="6.57" height="6.57" rx="1.1" fill="var(--level4)"/>
+</g>
+<g>
+<title>2026-12-05 · 15 contributions</title>
+<rect x="836.06" y="312.83" width="6.57" height="6.57" rx="1.1" fill="var(--level4)"/>
+</g>
+<g>
+<title>2026-12-06 · 10 contributions</title>
+<rect x="844.53" y="262.0" width="6.57" height="6.57" rx="1.1" fill="var(--level3)"/>
+</g>
+<g>
+<title>2026-12-07 · 6 contributions</title>
+<rect x="844.53" y="270.47" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<g>
+<title>2026-12-08 · 4 contributions</title>
+<rect x="844.53" y="278.94" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<g>
+<title>2026-12-09 · 6 contributions</title>
+<rect x="844.53" y="287.42" width="6.57" height="6.57" rx="1.1" fill="var(--level2)"/>
+</g>
+<text x="429.42" y="254" class="quiet" font-size="15.5">Jan</text>
+<text x="539.55" y="254" class="quiet" font-size="15.5">Apr</text>
+<text x="649.68" y="254" class="quiet" font-size="15.5">Jul</text>
+<text x="759.81" y="254" class="quiet" font-size="15.5">Oct</text>
+<text x="853" y="254" class="quiet" font-size="15.5" text-anchor="end">Dec</text>
+<text x="404" y="344.3" class="muted" font-size="15.5">Less</text>
+<rect x="449" y="332.3" width="12" height="12" rx="2" fill="var(--level0)"/>
+<rect x="466" y="332.3" width="12" height="12" rx="2" fill="var(--level1)"/>
+<rect x="483" y="332.3" width="12" height="12" rx="2" fill="var(--level2)"/>
+<rect x="500" y="332.3" width="12" height="12" rx="2" fill="var(--level3)"/>
+<rect x="517" y="332.3" width="12" height="12" rx="2" fill="var(--level4)"/>
+<text x="541" y="344.3" class="muted" font-size="15.5">More</text>
+</g>
+</svg>
